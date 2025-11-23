@@ -1,0 +1,7 @@
+{
+  "name": "SAFE SCHOOL",
+  "description": "Hệ thống phòng chống bạo lực học đường và tư vấn tâm lý học đường 2023-2024.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
